@@ -16,6 +16,7 @@ def main():
             print(something)
             if starting_point < minimum:
                 quotient, starting_point = divmod(starting_point, 100)
+
                 print(f" left max {quotient},{starting_point}")
                 if quotient == 0:
                     zero_list.append(quotient)
@@ -43,6 +44,8 @@ def main():
             if starting_point > maximum:
                 quotient, starting_point = divmod(starting_point, 100)
                 print(f" right max {quotient} , {starting_point}")
+                if quotient == 0:
+                    zero_list.append(quotient)
             if starting_point == 0:
                 zero_list.append(starting_point)
             list2.append(starting_point)
@@ -65,7 +68,10 @@ def main():
         print(f"zero : {len(zero_list)}")
         print(zero_list)
         print(list2)
-
-
+def zero_counter(number : int) : 
+    value = number - 50
+    new_value = value/100
+    print(new_value)
+    return new_value
 if __name__ == "__main__":
     main()
